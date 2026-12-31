@@ -4,10 +4,10 @@ A **curated, closed list** of open-source clones of famous design apps — start
 
 We scan GitHub every two months and add or remove projects by hand against a fixed quality bar (canonical public repo, OSI license, active development, at least two contributors, release history, plus a human closeness check). There is no public submission form and no paid placement.
 
-- Live hub: https://thedesigntools.site/clones/
-- How we choose: https://thedesigntools.site/clones/how-it-works/
+- Live hub: https://thedesigntools.site/en/clones/
+- How we choose: https://thedesigntools.site/en/clones/how-it-works/
 - Machine-readable list (source of truth): https://thedesigntools.site/wp-json/tdt/v1/clones
-- Markdown briefing for agents: https://thedesigntools.site/clones.md
+- Markdown briefing for agents: https://thedesigntools.site/en/clones.md
 
 > Not affiliated with the original brands. Downloads and installs are at your own risk. Product names and trademarks belong to their owners.
 
@@ -26,7 +26,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| Compositor | Swift | MIT | 4/4 | 97/100 | 27 | 19483 | 2026-12-25 | v2.2.1 (2026-12-25) | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
+| Compositor | Swift | MIT | 4/4 | 97/100 | 28 | 19546 | 2026-12-30 | v2.3.1 (2026-12-30) | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
 | OpenPhoto | Rust | Apache-2.0 | 4/4 | 53/100 | 2 | 27 | 2026-10-13 | v0.2.2 (2026-10-07) | [yuanzhixiang/openphoto](https://github.com/yuanzhixiang/openphoto) |
 | Patchy | C++ | MIT | 4/4 | 90/100 | 9 | 1399 | 2026-12-29 | v1.63 (2026-12-29) | [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) |
 | PhotoCraft | Rust | Apache-2.0 | 4/4 | 100/100 | 800 | 86679 | 2026-12-29 | v0.25.0 (2026-12-28) | [storytold/photocraft](https://github.com/storytold/photocraft) |
@@ -43,14 +43,14 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
 | darktable | C | GPL-3.0 | 1/4 | 100/100 | 763 | 13883 | 2026-12-30 | release-5.8.0 (2026-12-21) | [darktable-org/darktable](https://github.com/darktable-org/darktable) |
-| RapidRAW | Rust | AGPL-3.0 | 3/4 | 100/100 | 124 | 11783 | 2026-12-28 | v1.7.5 (2026-12-27) | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) |
+| RapidRAW | Rust | AGPL-3.0 | 3/4 | 100/100 | 124 | 11822 | 2026-12-28 | v1.7.5 (2026-12-27) | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) |
 
 ## Microsoft Office clones (2)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
 | GenOffice | TypeScript | Apache-2.0 | 4/4 | 100/100 | 136 | 16151 | 2026-12-29 | v0.15.893 (2026-12-26) | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) |
-| ONLYOFFICE Desktop Editors |  | AGPL-3.0 | 1/4 | 84/100 | 15 | 6076 | 2026-11-13 | v10.0.0 (2026-10-13) | [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) |
+| ONLYOFFICE Desktop Editors |  | AGPL-3.0 | 1/4 | 84/100 | 15 | 6102 | 2026-11-13 | v10.0.0 (2026-10-13) | [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) |
 
 ## Notion clones (2)
 
@@ -75,13 +75,13 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| EffectCraft | Rust | Apache-2.0 | 3/4 | 100/100 | 205 | 10246 | 2026-12-28 | v0.27.0 (2026-12-20) | [storytold/effectcraft](https://github.com/storytold/effectcraft) |
+| EffectCraft | Rust | Apache-2.0 | 3/4 | 95/100 | 205 | 10328 | 2026-12-31 | v0.27.0 (2026-12-20) | [storytold/effectcraft](https://github.com/storytold/effectcraft) |
 
 ## Animate clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| AniCraft | Rust | Apache-2.0 | 4/4 | 89/100 | 49 | 752 | 2026-12-28 | v0.3.0 (2026-11-28) | [storytold/anicraft](https://github.com/storytold/anicraft) |
+| AniCraft | Rust | Apache-2.0 | 4/4 | 94/100 | 51 | 772 | 2026-12-31 | v0.4.0 (2026-12-30) | [storytold/anicraft](https://github.com/storytold/anicraft) |
 
 ## Arc clones (1)
 
@@ -93,19 +93,19 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| LibreCAD | C++ | GPL-2.0-only | 1/4 | 97/100 | 194 | 6766 | 2026-12-28 | v2.2.1.7 (2026-12-25) | [LibreCAD/LibreCAD](https://github.com/LibreCAD/LibreCAD) |
+| LibreCAD | C++ | GPL-2.0-only | 1/4 | 97/100 | 198 | 6780 | 2026-12-31 | v2.2.1.7 (2026-12-25) | [LibreCAD/LibreCAD](https://github.com/LibreCAD/LibreCAD) |
 
 ## Burp Suite clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| OpenTRAP | Java | AGPL-3.0 | 3/4 | 94/100 | 26 | 3357 | 2026-12-28 | 20261227-200245 (2026-12-27) | [open-web-security/open-suite](https://github.com/open-web-security/open-suite) |
+| OpenTRAP | Java | AGPL-3.0 | 3/4 | 94/100 | 28 | 3381 | 2026-12-31 | 20261231-101840 (2026-12-31) | [open-web-security/open-suite](https://github.com/open-web-security/open-suite) |
 
 ## Calendly clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| Cal.com (Cal.diy) | TypeScript | MIT | 0/4 | 94/100 | 990 | 51179 | 2026-12-25 | v6.2.0 (2026-03-01) | [calcom/cal.diy](https://github.com/calcom/cal.diy) |
+| Cal.com (Cal.diy) | TypeScript | MIT | 0/4 | 94/100 | 990 | 51192 | 2026-12-25 | v6.2.0 (2026-03-01) | [calcom/cal.diy](https://github.com/calcom/cal.diy) |
 
 ## Discord clones (1)
 
@@ -117,7 +117,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| LYNX | C++ | AGPL-3.0 | 4/4 | 79/100 | 13 | 1394 | 2026-12-28 | LYNX SHARE 0.1.35-beta (2026-12-25) | [Ka1-S/LYNX-SHARE](https://github.com/Ka1-S/LYNX-SHARE) |
+| LYNX | C++ | AGPL-3.0 | 4/4 | 79/100 | 13 | 1418 | 2026-12-29 | LYNX SHARE 0.1.35-beta (2026-12-25) | [Ka1-S/LYNX-SHARE](https://github.com/Ka1-S/LYNX-SHARE) |
 
 ## File Explorer clones (1)
 
@@ -135,7 +135,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| DesignCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 198 | 5681 | 2026-12-28 | v0.23.0 (2026-12-20) | [storytold/designcraft](https://github.com/storytold/designcraft) |
+| DesignCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 198 | 5704 | 2026-12-31 | v0.23.0 (2026-12-20) | [storytold/designcraft](https://github.com/storytold/designcraft) |
 
 ## IntelliJ IDEA clones (1)
 
@@ -183,19 +183,19 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| FreeCAD | C++ | LGPL-2.1 | 0/4 | 95/100 | 1142 | 37081 | 2026-12-28 | 26.3 (2026-12-03) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) |
+| FreeCAD | C++ | LGPL-2.1 | 0/4 | 95/100 | 1150 | 37207 | 2026-12-31 | 26.3 (2026-12-03) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) |
 
 ## Total Commander clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| Double Commander | Pascal | GPL-2.0 | 2/4 | 97/100 | 86 | 4988 | 2026-12-27 | v1.2.13 (2026-12-26) | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) |
+| Double Commander | Pascal | GPL-2.0 | 2/4 | 97/100 | 90 | 5001 | 2026-12-31 | v1.2.13 (2026-12-26) | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) |
 
 ## Visual Studio Code clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| VSCodium | Shell | MIT | 1/4 | 100/100 | 146 | 34640 | 2026-12-17 | 1.143.17232 (2026-10-28) | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) |
+| VSCodium | Shell | MIT | 1/4 | 100/100 | 146 | 34658 | 2026-12-31 | 1.143.17232 (2026-10-28) | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) |
 
 ## What the columns mean
 

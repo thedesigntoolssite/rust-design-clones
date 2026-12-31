@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T23:32:36+00:00",
-  "lastmod": "2026-12-30T13:27:01+00:00",
-  "page": "https://thedesigntools.site/clones/",
-  "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
-  "rust": "https://thedesigntools.site/clones/rust/",
+  "generated_at": "2026-12-31T13:09:09+00:00",
+  "lastmod": "2026-12-31T13:28:06+00:00",
+  "page": "https://thedesigntools.site/en/clones/",
+  "how_it_works": "https://thedesigntools.site/en/clones/how-it-works/",
+  "rust": "https://thedesigntools.site/en/clones/rust/",
   "markdown": "https://thedesigntools.site/clones.md",
   "sitemap": "https://thedesigntools.site/clones-sitemap.xml",
   "policy": "Closed, hand-checked list. Reviewed every two months. Only quality projects that pass our hard gates and quality score are included. No affiliation with the original brands; downloads at your own risk.",
@@ -13,7 +13,7 @@
       "slug": "photo",
       "name": "Photo",
       "description": "Open-source photo editors and raster image tools that take on commercial photo software.",
-      "url": "https://thedesigntools.site/clones/category/photo/",
+      "url": "https://thedesigntools.site/en/clones/category/photo/",
       "indexable": true,
       "reviewed_clones": 6
     },
@@ -21,7 +21,7 @@
       "slug": "design",
       "name": "Design",
       "description": "Open-source interface design, vector and prototyping tools that take on commercial design software.",
-      "url": "https://thedesigntools.site/clones/category/design/",
+      "url": "https://thedesigntools.site/en/clones/category/design/",
       "indexable": true,
       "reviewed_clones": 6
     },
@@ -29,7 +29,7 @@
       "slug": "video",
       "name": "Video",
       "description": "Open-source video editors that take on commercial video editing software.",
-      "url": "https://thedesigntools.site/clones/category/video/",
+      "url": "https://thedesigntools.site/en/clones/category/video/",
       "indexable": true,
       "reviewed_clones": 4
     },
@@ -37,7 +37,7 @@
       "slug": "audio",
       "name": "Audio",
       "description": "Open-source music notation and audio tools that take on commercial music software.",
-      "url": "https://thedesigntools.site/clones/category/audio/",
+      "url": "https://thedesigntools.site/en/clones/category/audio/",
       "indexable": true,
       "reviewed_clones": 2
     },
@@ -45,7 +45,7 @@
       "slug": "office",
       "name": "Office",
       "description": "Open-source office suites that take on commercial document, spreadsheet and presentation software.",
-      "url": "https://thedesigntools.site/clones/category/office/",
+      "url": "https://thedesigntools.site/en/clones/category/office/",
       "indexable": true,
       "reviewed_clones": 6
     },
@@ -53,7 +53,7 @@
       "slug": "3d-cad",
       "name": "3D & CAD",
       "description": "Open-source 3D modelling, CAD and technical drawing tools that take on commercial CAD software.",
-      "url": "https://thedesigntools.site/clones/category/3d-cad/",
+      "url": "https://thedesigntools.site/en/clones/category/3d-cad/",
       "indexable": true,
       "reviewed_clones": 5
     },
@@ -61,7 +61,7 @@
       "slug": "code",
       "name": "Code",
       "description": "Open-source code editors and developer tools that take on commercial developer software.",
-      "url": "https://thedesigntools.site/clones/category/code/",
+      "url": "https://thedesigntools.site/en/clones/category/code/",
       "indexable": true,
       "reviewed_clones": 2
     },
@@ -69,7 +69,7 @@
       "slug": "services",
       "name": "Services",
       "description": "Open-source self-hostable alternatives to commercial online services.",
-      "url": "https://thedesigntools.site/clones/category/services/",
+      "url": "https://thedesigntools.site/en/clones/category/services/",
       "indexable": true,
       "reviewed_clones": 3
     },
@@ -77,7 +77,7 @@
       "slug": "utilities",
       "name": "Utilities",
       "description": "Open-source everyday desktop utilities that take on commercial utility software.",
-      "url": "https://thedesigntools.site/clones/category/utilities/",
+      "url": "https://thedesigntools.site/en/clones/category/utilities/",
       "indexable": true,
       "reviewed_clones": 5
     }
@@ -86,203 +86,203 @@
     {
       "slug": "abaqus",
       "name": "Abaqus",
-      "url": "https://thedesigntools.site/clones/abaqus/",
+      "url": "https://thedesigntools.site/en/clones/abaqus/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "acrobat",
       "name": "Acrobat",
-      "url": "https://thedesigntools.site/clones/acrobat/",
+      "url": "https://thedesigntools.site/en/clones/acrobat/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "after-effects",
       "name": "After Effects",
-      "url": "https://thedesigntools.site/clones/after-effects/",
+      "url": "https://thedesigntools.site/en/clones/after-effects/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "animate",
       "name": "Animate",
-      "url": "https://thedesigntools.site/clones/animate/",
+      "url": "https://thedesigntools.site/en/clones/animate/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "arc",
       "name": "Arc",
-      "url": "https://thedesigntools.site/clones/arc/",
+      "url": "https://thedesigntools.site/en/clones/arc/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "autocad",
       "name": "AutoCAD",
-      "url": "https://thedesigntools.site/clones/autocad/",
+      "url": "https://thedesigntools.site/en/clones/autocad/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "burp-suite",
       "name": "Burp Suite",
-      "url": "https://thedesigntools.site/clones/burp-suite/",
+      "url": "https://thedesigntools.site/en/clones/burp-suite/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "calendly",
       "name": "Calendly",
-      "url": "https://thedesigntools.site/clones/calendly/",
+      "url": "https://thedesigntools.site/en/clones/calendly/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "capcut",
       "name": "CapCut",
-      "url": "https://thedesigntools.site/clones/capcut/",
+      "url": "https://thedesigntools.site/en/clones/capcut/",
       "indexable": true,
       "reviewed_clones": 2
     },
     {
       "slug": "discord",
       "name": "Discord",
-      "url": "https://thedesigntools.site/clones/discord/",
+      "url": "https://thedesigntools.site/en/clones/discord/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "figma",
       "name": "Figma",
-      "url": "https://thedesigntools.site/clones/figma/",
+      "url": "https://thedesigntools.site/en/clones/figma/",
       "indexable": true,
       "reviewed_clones": 4
     },
     {
       "slug": "file-explorer",
       "name": "File Explorer",
-      "url": "https://thedesigntools.site/clones/file-explorer/",
+      "url": "https://thedesigntools.site/en/clones/file-explorer/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "fl-studio",
       "name": "FL Studio",
-      "url": "https://thedesigntools.site/clones/fl-studio/",
+      "url": "https://thedesigntools.site/en/clones/fl-studio/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "fusion-360",
       "name": "Fusion 360",
-      "url": "https://thedesigntools.site/clones/fusion-360/",
+      "url": "https://thedesigntools.site/en/clones/fusion-360/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "indesign",
       "name": "InDesign",
-      "url": "https://thedesigntools.site/clones/indesign/",
+      "url": "https://thedesigntools.site/en/clones/indesign/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "intellij-idea",
       "name": "IntelliJ IDEA",
-      "url": "https://thedesigntools.site/clones/intellij-idea/",
+      "url": "https://thedesigntools.site/en/clones/intellij-idea/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "lightroom",
       "name": "Lightroom",
-      "url": "https://thedesigntools.site/clones/lightroom/",
+      "url": "https://thedesigntools.site/en/clones/lightroom/",
       "indexable": true,
       "reviewed_clones": 2
     },
     {
       "slug": "linktree",
       "name": "Linktree",
-      "url": "https://thedesigntools.site/clones/linktree/",
+      "url": "https://thedesigntools.site/en/clones/linktree/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "logi-options-plus",
       "name": "Logi Options+",
-      "url": "https://thedesigntools.site/clones/logi-options-plus/",
+      "url": "https://thedesigntools.site/en/clones/logi-options-plus/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "microsoft-office",
       "name": "Microsoft Office",
-      "url": "https://thedesigntools.site/clones/microsoft-office/",
+      "url": "https://thedesigntools.site/en/clones/microsoft-office/",
       "indexable": true,
       "reviewed_clones": 2
     },
     {
       "slug": "miro",
       "name": "Miro",
-      "url": "https://thedesigntools.site/clones/miro/",
+      "url": "https://thedesigntools.site/en/clones/miro/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "notion",
       "name": "Notion",
-      "url": "https://thedesigntools.site/clones/notion/",
+      "url": "https://thedesigntools.site/en/clones/notion/",
       "indexable": true,
       "reviewed_clones": 2
     },
     {
       "slug": "photoshop",
       "name": "Photoshop",
-      "url": "https://thedesigntools.site/clones/photoshop/",
+      "url": "https://thedesigntools.site/en/clones/photoshop/",
       "indexable": true,
       "reviewed_clones": 4
     },
     {
       "slug": "powerpoint",
       "name": "PowerPoint",
-      "url": "https://thedesigntools.site/clones/powerpoint/",
+      "url": "https://thedesigntools.site/en/clones/powerpoint/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "revit",
       "name": "Revit",
-      "url": "https://thedesigntools.site/clones/revit/",
+      "url": "https://thedesigntools.site/en/clones/revit/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "sibelius",
       "name": "Sibelius",
-      "url": "https://thedesigntools.site/clones/sibelius/",
+      "url": "https://thedesigntools.site/en/clones/sibelius/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "solidworks",
       "name": "SolidWorks",
-      "url": "https://thedesigntools.site/clones/solidworks/",
+      "url": "https://thedesigntools.site/en/clones/solidworks/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "total-commander",
       "name": "Total Commander",
-      "url": "https://thedesigntools.site/clones/total-commander/",
+      "url": "https://thedesigntools.site/en/clones/total-commander/",
       "indexable": false,
       "reviewed_clones": 1
     },
     {
       "slug": "visual-studio-code",
       "name": "Visual Studio Code",
-      "url": "https://thedesigntools.site/clones/visual-studio-code/",
+      "url": "https://thedesigntools.site/en/clones/visual-studio-code/",
       "indexable": false,
       "reviewed_clones": 1
     }
@@ -297,7 +297,7 @@
       "category": {
         "slug": "video",
         "name": "Video",
-        "url": "https://thedesigntools.site/clones/category/video/"
+        "url": "https://thedesigntools.site/en/clones/category/video/"
       },
       "original_app": {
         "slug": "animate",
@@ -305,15 +305,15 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 752,
-      "forks": 327,
-      "contributors": 49,
-      "pushed_at": "2026-12-28T12:22:21Z",
+      "stars": 772,
+      "forks": 334,
+      "contributors": 51,
+      "pushed_at": "2026-12-31T09:29:34Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.3.0",
-        "published_at": "2026-11-28T08:56:06Z",
-        "url": "https://github.com/storytold/anicraft/releases/tag/v0.3.0"
+        "tag": "v0.4.0",
+        "published_at": "2026-12-30T01:30:53Z",
+        "url": "https://github.com/storytold/anicraft/releases/tag/v0.4.0"
       },
       "platforms": [
         "macOS",
@@ -336,7 +336,7 @@
         "files": 1,
         "mention": 1
       },
-      "quality_score": 89,
+      "quality_score": 94,
       "summary": "Open-source 2D vector animation studio in Rust with timeline, layers, keyframes and claimed .fla support.",
       "drawbacks": [
         "README warns it is early alpha and not yet for production animation work",
@@ -345,7 +345,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/anicraft/",
-      "last_checked": "2026-12-28 13:26:41"
+      "last_checked": "2026-12-31 13:27:54"
     },
     {
       "id": 16052,
@@ -356,7 +356,7 @@
       "category": {
         "slug": "office",
         "name": "Office",
-        "url": "https://thedesigntools.site/clones/category/office/"
+        "url": "https://thedesigntools.site/en/clones/category/office/"
       },
       "original_app": {
         "slug": "notion",
@@ -409,7 +409,7 @@
       "category": {
         "slug": "3d-cad",
         "name": "3D & CAD",
-        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+        "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
       "original_app": {
         "slug": "revit",
@@ -462,7 +462,7 @@
       "category": {
         "slug": "services",
         "name": "Services",
-        "url": "https://thedesigntools.site/clones/category/services/"
+        "url": "https://thedesigntools.site/en/clones/category/services/"
       },
       "original_app": {
         "slug": "calendly",
@@ -470,8 +470,8 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 51179,
-      "forks": 16044,
+      "stars": 51192,
+      "forks": 16037,
       "contributors": 990,
       "pushed_at": "2026-12-25T12:21:41Z",
       "activity": "active",
@@ -500,7 +500,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/cal-com/",
-      "last_checked": "2026-12-29 13:26:25"
+      "last_checked": "2026-12-31 13:28:04"
     },
     {
       "id": 15973,
@@ -511,7 +511,7 @@
       "category": {
         "slug": "photo",
         "name": "Photo",
-        "url": "https://thedesigntools.site/clones/category/photo/"
+        "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
       "original_app": {
         "slug": "photoshop",
@@ -519,15 +519,15 @@
       },
       "language": "Swift",
       "license": "MIT",
-      "stars": 19483,
-      "forks": 1940,
-      "contributors": 27,
-      "pushed_at": "2026-12-25T07:32:29Z",
+      "stars": 19546,
+      "forks": 1942,
+      "contributors": 28,
+      "pushed_at": "2026-12-30T04:00:15Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v2.2.1",
-        "published_at": "2026-12-25T07:32:28Z",
-        "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.2.1"
+        "tag": "v2.3.1",
+        "published_at": "2026-12-30T04:00:14Z",
+        "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.3.1"
       },
       "platforms": [
         "macOS"
@@ -556,7 +556,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/compositor/",
-      "last_checked": "2026-12-28 13:26:52"
+      "last_checked": "2026-12-31 13:28:04"
     },
     {
       "id": 15976,
@@ -567,7 +567,7 @@
       "category": {
         "slug": "video",
         "name": "Video",
-        "url": "https://thedesigntools.site/clones/category/video/"
+        "url": "https://thedesigntools.site/en/clones/category/video/"
       },
       "original_app": {
         "slug": "capcut",
@@ -620,7 +620,7 @@
       "category": {
         "slug": "utilities",
         "name": "Utilities",
-        "url": "https://thedesigntools.site/clones/category/utilities/"
+        "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
       "original_app": {
         "slug": "arc",
@@ -671,7 +671,7 @@
       "category": {
         "slug": "photo",
         "name": "Photo",
-        "url": "https://thedesigntools.site/clones/category/photo/"
+        "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
       "original_app": {
         "slug": "lightroom",
@@ -724,7 +724,7 @@
       "category": {
         "slug": "office",
         "name": "Office",
-        "url": "https://thedesigntools.site/clones/category/office/"
+        "url": "https://thedesigntools.site/en/clones/category/office/"
       },
       "original_app": {
         "slug": "powerpoint",
@@ -783,7 +783,7 @@
       "category": {
         "slug": "design",
         "name": "Design",
-        "url": "https://thedesigntools.site/clones/category/design/"
+        "url": "https://thedesigntools.site/en/clones/category/design/"
       },
       "original_app": {
         "slug": "figma",
@@ -841,7 +841,7 @@
       "category": {
         "slug": "design",
         "name": "Design",
-        "url": "https://thedesigntools.site/clones/category/design/"
+        "url": "https://thedesigntools.site/en/clones/category/design/"
       },
       "original_app": {
         "slug": "indesign",
@@ -849,10 +849,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 5681,
-      "forks": 3771,
+      "stars": 5704,
+      "forks": 3783,
       "contributors": 198,
-      "pushed_at": "2026-12-28T11:10:33Z",
+      "pushed_at": "2026-12-31T11:04:53Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.23.0",
@@ -885,11 +885,11 @@
       "drawbacks": [
         "README and roadmap label the project pre-alpha / early development",
         ".idml compatibility is claimed by the project and has not been independently round-trip tested",
-        "InDesign plug-ins and print-production colour workflows are not claimed as compatible"
+        "InDesign plug-ins and print-production color workflows are not claimed as compatible"
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/designcraft/",
-      "last_checked": "2026-12-28 13:26:36"
+      "last_checked": "2026-12-31 13:27:50"
     },
     {
       "id": 16053,
@@ -900,7 +900,7 @@
       "category": {
         "slug": "office",
         "name": "Office",
-        "url": "https://thedesigntools.site/clones/category/office/"
+        "url": "https://thedesigntools.site/en/clones/category/office/"
       },
       "original_app": {
         "slug": "notion",
@@ -952,7 +952,7 @@
       "category": {
         "slug": "utilities",
         "name": "Utilities",
-        "url": "https://thedesigntools.site/clones/category/utilities/"
+        "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
       "original_app": {
         "slug": "total-commander",
@@ -960,10 +960,10 @@
       },
       "language": "Pascal",
       "license": "GPL-2.0",
-      "stars": 4988,
-      "forks": 429,
-      "contributors": 86,
-      "pushed_at": "2026-12-27T14:11:42Z",
+      "stars": 5001,
+      "forks": 433,
+      "contributors": 90,
+      "pushed_at": "2026-12-31T10:02:47Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.2.13",
@@ -992,7 +992,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/double-commander/",
-      "last_checked": "2026-12-28 13:26:45"
+      "last_checked": "2026-12-31 13:27:58"
     },
     {
       "id": 16077,
@@ -1003,7 +1003,7 @@
       "category": {
         "slug": "video",
         "name": "Video",
-        "url": "https://thedesigntools.site/clones/category/video/"
+        "url": "https://thedesigntools.site/en/clones/category/video/"
       },
       "original_app": {
         "slug": "after-effects",
@@ -1011,10 +1011,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 10246,
-      "forks": 4923,
+      "stars": 10328,
+      "forks": 4954,
       "contributors": 205,
-      "pushed_at": "2026-12-28T11:10:52Z",
+      "pushed_at": "2026-12-31T11:05:15Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.27.0",
@@ -1037,7 +1037,7 @@
         "files": 0,
         "mention": 1
       },
-      "quality_score": 100,
+      "quality_score": 95,
       "summary": "Open-source motion graphics and visual effects studio in Rust with keyframes, effects, 3D cameras and a render queue.",
       "drawbacks": [
         "README states EffectCraft is in alpha and tracks target-app parity honestly",
@@ -1046,7 +1046,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/effectcraft/",
-      "last_checked": "2026-12-28 13:26:39"
+      "last_checked": "2026-12-31 13:27:53"
     },
     {
       "id": 16055,
@@ -1057,7 +1057,7 @@
       "category": {
         "slug": "design",
         "name": "Design",
-        "url": "https://thedesigntools.site/clones/category/design/"
+        "url": "https://thedesigntools.site/en/clones/category/design/"
       },
       "original_app": {
         "slug": "miro",
@@ -1109,7 +1109,7 @@
       "category": {
         "slug": "3d-cad",
         "name": "3D & CAD",
-        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+        "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
       "original_app": {
         "slug": "abaqus",
@@ -1162,7 +1162,7 @@
       "category": {
         "slug": "design",
         "name": "Design",
-        "url": "https://thedesigntools.site/clones/category/design/"
+        "url": "https://thedesigntools.site/en/clones/category/design/"
       },
       "original_app": {
         "slug": "figma",
@@ -1225,7 +1225,7 @@
       "category": {
         "slug": "3d-cad",
         "name": "3D & CAD",
-        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+        "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
       "original_app": {
         "slug": "solidworks",
@@ -1233,10 +1233,10 @@
       },
       "language": "C++",
       "license": "LGPL-2.1",
-      "stars": 37081,
-      "forks": 6699,
-      "contributors": 1142,
-      "pushed_at": "2026-12-28T11:53:52Z",
+      "stars": 37207,
+      "forks": 6716,
+      "contributors": 1150,
+      "pushed_at": "2026-12-31T12:21:48Z",
       "activity": "active",
       "latest_release": {
         "tag": "26.3",
@@ -1266,7 +1266,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/freecad/",
-      "last_checked": "2026-12-28 13:26:44"
+      "last_checked": "2026-12-31 13:27:58"
     },
     {
       "id": 15977,
@@ -1277,7 +1277,7 @@
       "category": {
         "slug": "office",
         "name": "Office",
-        "url": "https://thedesigntools.site/clones/category/office/"
+        "url": "https://thedesigntools.site/en/clones/category/office/"
       },
       "original_app": {
         "slug": "microsoft-office",
@@ -1335,7 +1335,7 @@
       "category": {
         "slug": "services",
         "name": "Services",
-        "url": "https://thedesigntools.site/clones/category/services/"
+        "url": "https://thedesigntools.site/en/clones/category/services/"
       },
       "original_app": {
         "slug": "discord",
@@ -1388,7 +1388,7 @@
       "category": {
         "slug": "3d-cad",
         "name": "3D & CAD",
-        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+        "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
       "original_app": {
         "slug": "autocad",
@@ -1396,10 +1396,10 @@
       },
       "language": "C++",
       "license": "GPL-2.0-only",
-      "stars": 6766,
-      "forks": 1367,
-      "contributors": 194,
-      "pushed_at": "2026-12-28T03:33:43Z",
+      "stars": 6780,
+      "forks": 1375,
+      "contributors": 198,
+      "pushed_at": "2026-12-31T11:46:50Z",
       "activity": "active",
       "latest_release": {
         "tag": "v2.2.1.7",
@@ -1439,7 +1439,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/librecad/",
-      "last_checked": "2026-12-28 13:26:46"
+      "last_checked": "2026-12-31 13:27:59"
     },
     {
       "id": 15980,
@@ -1450,7 +1450,7 @@
       "category": {
         "slug": "services",
         "name": "Services",
-        "url": "https://thedesigntools.site/clones/category/services/"
+        "url": "https://thedesigntools.site/en/clones/category/services/"
       },
       "original_app": {
         "slug": "linktree",
@@ -1501,7 +1501,7 @@
       "category": {
         "slug": "audio",
         "name": "Audio",
-        "url": "https://thedesigntools.site/clones/category/audio/"
+        "url": "https://thedesigntools.site/en/clones/category/audio/"
       },
       "original_app": {
         "slug": "fl-studio",
@@ -1509,10 +1509,10 @@
       },
       "language": "C++",
       "license": "AGPL-3.0",
-      "stars": 1394,
-      "forks": 169,
+      "stars": 1418,
+      "forks": 176,
       "contributors": 13,
-      "pushed_at": "2026-12-28T12:25:35Z",
+      "pushed_at": "2026-12-29T16:10:39Z",
       "activity": "active",
       "latest_release": {
         "tag": "LYNX SHARE 0.1.35-beta",
@@ -1548,7 +1548,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/lynx/",
-      "last_checked": "2026-12-28 13:26:42"
+      "last_checked": "2026-12-31 13:27:56"
     },
     {
       "id": 15957,
@@ -1559,7 +1559,7 @@
       "category": {
         "slug": "audio",
         "name": "Audio",
-        "url": "https://thedesigntools.site/clones/category/audio/"
+        "url": "https://thedesigntools.site/en/clones/category/audio/"
       },
       "original_app": {
         "slug": "sibelius",
@@ -1611,7 +1611,7 @@
       "category": {
         "slug": "office",
         "name": "Office",
-        "url": "https://thedesigntools.site/clones/category/office/"
+        "url": "https://thedesigntools.site/en/clones/category/office/"
       },
       "original_app": {
         "slug": "microsoft-office",
@@ -1619,8 +1619,8 @@
       },
       "language": "",
       "license": "AGPL-3.0",
-      "stars": 6076,
-      "forks": 612,
+      "stars": 6102,
+      "forks": 614,
       "contributors": 15,
       "pushed_at": "2026-11-13T11:50:06Z",
       "activity": "active",
@@ -1657,7 +1657,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/onlyoffice-desktop-editors/",
-      "last_checked": "2026-12-28 13:26:43"
+      "last_checked": "2026-12-31 13:27:56"
     },
     {
       "id": 15956,
@@ -1668,7 +1668,7 @@
       "category": {
         "slug": "video",
         "name": "Video",
-        "url": "https://thedesigntools.site/clones/category/video/"
+        "url": "https://thedesigntools.site/en/clones/category/video/"
       },
       "original_app": {
         "slug": "capcut",
@@ -1717,7 +1717,7 @@
       "category": {
         "slug": "code",
         "name": "Code",
-        "url": "https://thedesigntools.site/clones/category/code/"
+        "url": "https://thedesigntools.site/en/clones/category/code/"
       },
       "original_app": {
         "slug": "intellij-idea",
@@ -1770,7 +1770,7 @@
       "category": {
         "slug": "utilities",
         "name": "Utilities",
-        "url": "https://thedesigntools.site/clones/category/utilities/"
+        "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
       "original_app": {
         "slug": "logi-options-plus",
@@ -1823,7 +1823,7 @@
       "category": {
         "slug": "design",
         "name": "Design",
-        "url": "https://thedesigntools.site/clones/category/design/"
+        "url": "https://thedesigntools.site/en/clones/category/design/"
       },
       "original_app": {
         "slug": "figma",
@@ -1885,7 +1885,7 @@
       "category": {
         "slug": "photo",
         "name": "Photo",
-        "url": "https://thedesigntools.site/clones/category/photo/"
+        "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
       "original_app": {
         "slug": "photoshop",
@@ -1941,7 +1941,7 @@
       "category": {
         "slug": "utilities",
         "name": "Utilities",
-        "url": "https://thedesigntools.site/clones/category/utilities/"
+        "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
       "original_app": {
         "slug": "burp-suite",
@@ -1949,15 +1949,15 @@
       },
       "language": "Java",
       "license": "AGPL-3.0",
-      "stars": 3357,
-      "forks": 384,
-      "contributors": 26,
-      "pushed_at": "2026-12-28T12:15:17Z",
+      "stars": 3381,
+      "forks": 394,
+      "contributors": 28,
+      "pushed_at": "2026-12-31T10:31:44Z",
       "activity": "active",
       "latest_release": {
-        "tag": "20261227-200245",
-        "published_at": "2026-12-27T20:14:31Z",
-        "url": "https://github.com/open-web-security/open-suite/releases/tag/20261227-200245"
+        "tag": "20261231-101840",
+        "published_at": "2026-12-31T10:31:45Z",
+        "url": "https://github.com/open-web-security/open-suite/releases/tag/20261231-101840"
       },
       "platforms": [
         "macOS",
@@ -1983,7 +1983,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/opentrap/",
-      "last_checked": "2026-12-28 13:26:37"
+      "last_checked": "2026-12-31 13:27:51"
     },
     {
       "id": 16074,
@@ -1994,7 +1994,7 @@
       "category": {
         "slug": "photo",
         "name": "Photo",
-        "url": "https://thedesigntools.site/clones/category/photo/"
+        "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
       "original_app": {
         "slug": "photoshop",
@@ -2052,7 +2052,7 @@
       "category": {
         "slug": "office",
         "name": "Office",
-        "url": "https://thedesigntools.site/clones/category/office/"
+        "url": "https://thedesigntools.site/en/clones/category/office/"
       },
       "original_app": {
         "slug": "acrobat",
@@ -2111,7 +2111,7 @@
       "category": {
         "slug": "design",
         "name": "Design",
-        "url": "https://thedesigntools.site/clones/category/design/"
+        "url": "https://thedesigntools.site/en/clones/category/design/"
       },
       "original_app": {
         "slug": "figma",
@@ -2163,7 +2163,7 @@
       "category": {
         "slug": "photo",
         "name": "Photo",
-        "url": "https://thedesigntools.site/clones/category/photo/"
+        "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
       "original_app": {
         "slug": "photoshop",
@@ -2226,7 +2226,7 @@
       "category": {
         "slug": "photo",
         "name": "Photo",
-        "url": "https://thedesigntools.site/clones/category/photo/"
+        "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
       "original_app": {
         "slug": "lightroom",
@@ -2234,8 +2234,8 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 11783,
-      "forks": 754,
+      "stars": 11822,
+      "forks": 758,
       "contributors": 124,
       "pushed_at": "2026-12-28T23:11:20Z",
       "activity": "active",
@@ -2273,7 +2273,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rapidraw/",
-      "last_checked": "2026-12-29 13:26:26"
+      "last_checked": "2026-12-31 13:28:06"
     },
     {
       "id": 15981,
@@ -2284,7 +2284,7 @@
       "category": {
         "slug": "utilities",
         "name": "Utilities",
-        "url": "https://thedesigntools.site/clones/category/utilities/"
+        "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
       "original_app": {
         "slug": "file-explorer",
@@ -2337,7 +2337,7 @@
       "category": {
         "slug": "3d-cad",
         "name": "3D & CAD",
-        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+        "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
       "original_app": {
         "slug": "fusion-360",
@@ -2391,7 +2391,7 @@
       "category": {
         "slug": "code",
         "name": "Code",
-        "url": "https://thedesigntools.site/clones/category/code/"
+        "url": "https://thedesigntools.site/en/clones/category/code/"
       },
       "original_app": {
         "slug": "visual-studio-code",
@@ -2399,10 +2399,10 @@
       },
       "language": "Shell",
       "license": "MIT",
-      "stars": 34640,
-      "forks": 1973,
+      "stars": 34658,
+      "forks": 1978,
       "contributors": 146,
-      "pushed_at": "2026-12-17T00:28:41Z",
+      "pushed_at": "2026-12-31T09:37:24Z",
       "activity": "active",
       "latest_release": {
         "tag": "1.143.17232",
@@ -2432,7 +2432,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/vscodium/",
-      "last_checked": "2026-12-28 13:26:51"
+      "last_checked": "2026-12-31 13:28:03"
     }
   ]
 }
