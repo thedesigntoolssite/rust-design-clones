@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:09:09+00:00",
-  "lastmod": "2026-12-31T13:28:06+00:00",
+  "generated_at": "2027-01-01T13:41:27+00:00",
+  "lastmod": "2027-01-01T13:28:08+00:00",
   "page": "https://thedesigntools.site/en/clones/",
   "how_it_works": "https://thedesigntools.site/en/clones/how-it-works/",
   "rust": "https://thedesigntools.site/en/clones/rust/",
@@ -299,6 +299,13 @@
         "name": "Video",
         "url": "https://thedesigntools.site/en/clones/category/video/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "animate",
         "name": "Animate"
@@ -358,13 +365,14 @@
         "name": "Office",
         "url": "https://thedesigntools.site/en/clones/category/office/"
       },
+      "disciplines": [],
       "original_app": {
         "slug": "notion",
         "name": "Notion"
       },
       "language": "Dart",
       "license": "AGPL-3.0",
-      "stars": 81087,
+      "stars": 81149,
       "forks": 6556,
       "contributors": 382,
       "pushed_at": "2026-12-23T00:41:54Z",
@@ -398,7 +406,7 @@
       ],
       "screenshot": null,
       "tool_url": "",
-      "last_checked": "2026-12-30 13:26:51"
+      "last_checked": "2027-01-01 13:28:08"
     },
     {
       "id": 16082,
@@ -411,6 +419,18 @@
         "name": "3D & CAD",
         "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
+      "disciplines": [
+        {
+          "slug": "architecture",
+          "name": "Architecture",
+          "url": "https://thedesigntools.site/discipline/architecture/"
+        },
+        {
+          "slug": "physical-product-design",
+          "name": "Physical Product Design",
+          "url": "https://thedesigntools.site/discipline/physical-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "revit",
         "name": "Revit"
@@ -464,6 +484,13 @@
         "name": "Services",
         "url": "https://thedesigntools.site/en/clones/category/services/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "calendly",
         "name": "Calendly"
@@ -513,6 +540,13 @@
         "name": "Photo",
         "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "photoshop",
         "name": "Photoshop"
@@ -569,16 +603,28 @@
         "name": "Video",
         "url": "https://thedesigntools.site/en/clones/category/video/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        },
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "capcut",
         "name": "CapCut"
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 30304,
-      "forks": 3693,
+      "stars": 31273,
+      "forks": 3809,
       "contributors": 67,
-      "pushed_at": "2026-12-28T14:14:46Z",
+      "pushed_at": "2026-12-31T21:59:48Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.2.15",
@@ -609,7 +655,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/concat/",
-      "last_checked": "2026-12-29 13:26:32"
+      "last_checked": "2027-01-01 13:27:55"
     },
     {
       "id": 16086,
@@ -622,6 +668,7 @@
         "name": "Utilities",
         "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
+      "disciplines": [],
       "original_app": {
         "slug": "arc",
         "name": "Arc"
@@ -673,16 +720,23 @@
         "name": "Photo",
         "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "lightroom",
         "name": "Lightroom"
       },
       "language": "C",
       "license": "GPL-3.0",
-      "stars": 13883,
-      "forks": 1577,
+      "stars": 13910,
+      "forks": 1581,
       "contributors": 763,
-      "pushed_at": "2026-12-30T12:15:01Z",
+      "pushed_at": "2027-01-01T00:33:07Z",
       "activity": "active",
       "latest_release": {
         "tag": "release-5.8.0",
@@ -713,7 +767,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/darktable/",
-      "last_checked": "2026-12-30 13:26:50"
+      "last_checked": "2027-01-01 13:28:07"
     },
     {
       "id": 16081,
@@ -726,6 +780,13 @@
         "name": "Office",
         "url": "https://thedesigntools.site/en/clones/category/office/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "powerpoint",
         "name": "PowerPoint"
@@ -785,6 +846,13 @@
         "name": "Design",
         "url": "https://thedesigntools.site/en/clones/category/design/"
       },
+      "disciplines": [
+        {
+          "slug": "digital-product-design",
+          "name": "Digital Product Design",
+          "url": "https://thedesigntools.site/discipline/digital-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "figma",
         "name": "Figma"
@@ -843,6 +911,13 @@
         "name": "Design",
         "url": "https://thedesigntools.site/en/clones/category/design/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "indesign",
         "name": "InDesign"
@@ -902,6 +977,7 @@
         "name": "Office",
         "url": "https://thedesigntools.site/en/clones/category/office/"
       },
+      "disciplines": [],
       "original_app": {
         "slug": "notion",
         "name": "Notion"
@@ -954,6 +1030,13 @@
         "name": "Utilities",
         "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "total-commander",
         "name": "Total Commander"
@@ -1005,6 +1088,13 @@
         "name": "Video",
         "url": "https://thedesigntools.site/en/clones/category/video/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "after-effects",
         "name": "After Effects"
@@ -1059,6 +1149,13 @@
         "name": "Design",
         "url": "https://thedesigntools.site/en/clones/category/design/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "miro",
         "name": "Miro"
@@ -1111,6 +1208,18 @@
         "name": "3D & CAD",
         "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
+      "disciplines": [
+        {
+          "slug": "architecture",
+          "name": "Architecture",
+          "url": "https://thedesigntools.site/discipline/architecture/"
+        },
+        {
+          "slug": "physical-product-design",
+          "name": "Physical Product Design",
+          "url": "https://thedesigntools.site/discipline/physical-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "abaqus",
         "name": "Abaqus"
@@ -1164,16 +1273,23 @@
         "name": "Design",
         "url": "https://thedesigntools.site/en/clones/category/design/"
       },
+      "disciplines": [
+        {
+          "slug": "digital-product-design",
+          "name": "Digital Product Design",
+          "url": "https://thedesigntools.site/discipline/digital-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "figma",
         "name": "Figma"
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 6319,
-      "forks": 2195,
-      "contributors": 236,
-      "pushed_at": "2026-12-29T11:18:08Z",
+      "stars": 6374,
+      "forks": 2214,
+      "contributors": 242,
+      "pushed_at": "2027-01-01T11:30:13Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.21.0",
@@ -1214,7 +1330,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/figcraft/main/docs/images/shot-1-hero.png",
       "tool_url": "https://thedesigntools.site/tools/figcraft/",
-      "last_checked": "2026-12-29 13:26:45"
+      "last_checked": "2027-01-01 13:28:05"
     },
     {
       "id": 15959,
@@ -1227,6 +1343,13 @@
         "name": "3D & CAD",
         "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
+      "disciplines": [
+        {
+          "slug": "physical-product-design",
+          "name": "Physical Product Design",
+          "url": "https://thedesigntools.site/discipline/physical-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "solidworks",
         "name": "SolidWorks"
@@ -1279,21 +1402,28 @@
         "name": "Office",
         "url": "https://thedesigntools.site/en/clones/category/office/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "microsoft-office",
         "name": "Microsoft Office"
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 16151,
-      "forks": 2143,
-      "contributors": 136,
-      "pushed_at": "2026-12-29T11:26:54Z",
+      "stars": 16408,
+      "forks": 2173,
+      "contributors": 145,
+      "pushed_at": "2027-01-01T01:05:58Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.15.893",
-        "published_at": "2026-12-26T14:00:35Z",
-        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.893"
+        "tag": "v0.15.1296",
+        "published_at": "2026-12-30T14:47:11Z",
+        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.1296"
       },
       "platforms": [
         "macOS",
@@ -1324,7 +1454,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/genoffice/",
-      "last_checked": "2026-12-29 13:26:32"
+      "last_checked": "2027-01-01 13:27:56"
     },
     {
       "id": 16084,
@@ -1337,6 +1467,7 @@
         "name": "Services",
         "url": "https://thedesigntools.site/en/clones/category/services/"
       },
+      "disciplines": [],
       "original_app": {
         "slug": "discord",
         "name": "Discord"
@@ -1390,6 +1521,13 @@
         "name": "3D & CAD",
         "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
+      "disciplines": [
+        {
+          "slug": "physical-product-design",
+          "name": "Physical Product Design",
+          "url": "https://thedesigntools.site/discipline/physical-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "autocad",
         "name": "AutoCAD"
@@ -1452,14 +1590,21 @@
         "name": "Services",
         "url": "https://thedesigntools.site/en/clones/category/services/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "linktree",
         "name": "Linktree"
       },
       "language": "PHP",
       "license": "AGPL-3.0",
-      "stars": 4004,
-      "forks": 456,
+      "stars": 4011,
+      "forks": 458,
       "contributors": 46,
       "pushed_at": "2026-12-18T18:21:03Z",
       "activity": "active",
@@ -1490,7 +1635,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/linkstack/",
-      "last_checked": "2026-12-29 13:26:37"
+      "last_checked": "2027-01-01 13:28:01"
     },
     {
       "id": 16079,
@@ -1503,6 +1648,13 @@
         "name": "Audio",
         "url": "https://thedesigntools.site/en/clones/category/audio/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "fl-studio",
         "name": "FL Studio"
@@ -1561,16 +1713,23 @@
         "name": "Audio",
         "url": "https://thedesigntools.site/en/clones/category/audio/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "sibelius",
         "name": "Sibelius"
       },
       "language": "C++",
       "license": "GPL-3.0-only",
-      "stars": 15716,
-      "forks": 3524,
-      "contributors": 578,
-      "pushed_at": "2026-12-29T09:12:12Z",
+      "stars": 15735,
+      "forks": 3529,
+      "contributors": 579,
+      "pushed_at": "2027-01-01T08:17:28Z",
       "activity": "active",
       "latest_release": {
         "tag": "v4.7.8",
@@ -1600,7 +1759,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/musescore-studio/",
-      "last_checked": "2026-12-29 13:26:47"
+      "last_checked": "2027-01-01 13:28:06"
     },
     {
       "id": 15958,
@@ -1613,6 +1772,13 @@
         "name": "Office",
         "url": "https://thedesigntools.site/en/clones/category/office/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "microsoft-office",
         "name": "Microsoft Office"
@@ -1670,6 +1836,13 @@
         "name": "Video",
         "url": "https://thedesigntools.site/en/clones/category/video/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "capcut",
         "name": "CapCut"
@@ -1719,21 +1892,28 @@
         "name": "Code",
         "url": "https://thedesigntools.site/en/clones/category/code/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "intellij-idea",
         "name": "IntelliJ IDEA"
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 17837,
-      "forks": 1791,
-      "contributors": 453,
-      "pushed_at": "2026-12-29T11:44:26Z",
+      "stars": 18391,
+      "forks": 1853,
+      "contributors": 489,
+      "pushed_at": "2027-01-01T11:13:59Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.1.63",
-        "published_at": "2026-12-24T23:03:51Z",
-        "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.63"
+        "tag": "v0.1.64",
+        "published_at": "2026-12-29T14:38:47Z",
+        "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.64"
       },
       "platforms": [
         "macOS",
@@ -1759,7 +1939,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openidea/",
-      "last_checked": "2026-12-29 13:26:36"
+      "last_checked": "2027-01-01 13:28:00"
     },
     {
       "id": 16085,
@@ -1772,6 +1952,7 @@
         "name": "Utilities",
         "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
+      "disciplines": [],
       "original_app": {
         "slug": "logi-options-plus",
         "name": "Logi Options+"
@@ -1825,16 +2006,23 @@
         "name": "Design",
         "url": "https://thedesigntools.site/en/clones/category/design/"
       },
+      "disciplines": [
+        {
+          "slug": "digital-product-design",
+          "name": "Digital Product Design",
+          "url": "https://thedesigntools.site/discipline/digital-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "figma",
         "name": "Figma"
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 11732,
-      "forks": 1282,
-      "contributors": 116,
-      "pushed_at": "2026-12-29T11:17:50Z",
+      "stars": 11901,
+      "forks": 1308,
+      "contributors": 131,
+      "pushed_at": "2027-01-01T12:26:01Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.19.0",
@@ -1874,7 +2062,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openpencil/",
-      "last_checked": "2026-12-29 13:26:31"
+      "last_checked": "2027-01-01 13:27:54"
     },
     {
       "id": 15932,
@@ -1887,13 +2075,20 @@
         "name": "Photo",
         "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "photoshop",
         "name": "Photoshop"
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 27,
+      "stars": 28,
       "forks": 7,
       "contributors": 2,
       "pushed_at": "2026-10-13T13:04:35Z",
@@ -1930,7 +2125,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/yuanzhixiang/openphoto/main/docs/images/hero.png",
       "tool_url": "https://thedesigntools.site/tools/openphoto/",
-      "last_checked": "2026-12-29 13:26:41"
+      "last_checked": "2027-01-01 13:28:03"
     },
     {
       "id": 16087,
@@ -1943,6 +2138,7 @@
         "name": "Utilities",
         "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
+      "disciplines": [],
       "original_app": {
         "slug": "burp-suite",
         "name": "Burp Suite"
@@ -1996,6 +2192,13 @@
         "name": "Photo",
         "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "photoshop",
         "name": "Photoshop"
@@ -2054,6 +2257,13 @@
         "name": "Office",
         "url": "https://thedesigntools.site/en/clones/category/office/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "acrobat",
         "name": "Acrobat"
@@ -2113,6 +2323,13 @@
         "name": "Design",
         "url": "https://thedesigntools.site/en/clones/category/design/"
       },
+      "disciplines": [
+        {
+          "slug": "digital-product-design",
+          "name": "Digital Product Design",
+          "url": "https://thedesigntools.site/discipline/digital-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "figma",
         "name": "Figma"
@@ -2165,16 +2382,23 @@
         "name": "Photo",
         "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "photoshop",
         "name": "Photoshop"
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 86679,
-      "forks": 14898,
-      "contributors": 800,
-      "pushed_at": "2026-12-29T12:04:05Z",
+      "stars": 87249,
+      "forks": 14954,
+      "contributors": 803,
+      "pushed_at": "2027-01-01T12:26:52Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.25.0",
@@ -2215,7 +2439,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
       "tool_url": "https://thedesigntools.site/tools/photocraft-artcraft/",
-      "last_checked": "2026-12-29 13:26:40"
+      "last_checked": "2027-01-01 13:28:03"
     },
     {
       "id": 15974,
@@ -2228,6 +2452,13 @@
         "name": "Photo",
         "url": "https://thedesigntools.site/en/clones/category/photo/"
       },
+      "disciplines": [
+        {
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "url": "https://thedesigntools.site/discipline/graphic-design/"
+        }
+      ],
       "original_app": {
         "slug": "lightroom",
         "name": "Lightroom"
@@ -2286,16 +2517,23 @@
         "name": "Utilities",
         "url": "https://thedesigntools.site/en/clones/category/utilities/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "file-explorer",
         "name": "File Explorer"
       },
       "language": "Rust",
       "license": "MIT",
-      "stars": 25993,
-      "forks": 1586,
-      "contributors": 358,
-      "pushed_at": "2026-12-29T12:25:44Z",
+      "stars": 28640,
+      "forks": 1769,
+      "contributors": 405,
+      "pushed_at": "2027-01-01T12:25:32Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.3.5",
@@ -2326,7 +2564,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rustyfiles/",
-      "last_checked": "2026-12-29 13:26:39"
+      "last_checked": "2027-01-01 13:28:02"
     },
     {
       "id": 15978,
@@ -2339,21 +2577,28 @@
         "name": "3D & CAD",
         "url": "https://thedesigntools.site/en/clones/category/3d-cad/"
       },
+      "disciplines": [
+        {
+          "slug": "physical-product-design",
+          "name": "Physical Product Design",
+          "url": "https://thedesigntools.site/discipline/physical-product-design/"
+        }
+      ],
       "original_app": {
         "slug": "fusion-360",
         "name": "Fusion 360"
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 23485,
-      "forks": 3483,
-      "contributors": 946,
-      "pushed_at": "2026-12-29T12:25:28Z",
+      "stars": 23881,
+      "forks": 3550,
+      "contributors": 1003,
+      "pushed_at": "2027-01-01T12:23:13Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.76.0",
-        "published_at": "2026-12-28T14:43:52Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.76.0"
+        "tag": "v0.79.0",
+        "published_at": "2026-12-31T15:26:39Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.79.0"
       },
       "platforms": [
         "macOS",
@@ -2380,7 +2625,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/solidcraft-cad/",
-      "last_checked": "2026-12-29 13:26:34"
+      "last_checked": "2027-01-01 13:27:58"
     },
     {
       "id": 15961,
@@ -2393,6 +2638,13 @@
         "name": "Code",
         "url": "https://thedesigntools.site/en/clones/category/code/"
       },
+      "disciplines": [
+        {
+          "slug": "cross-discipline-workflow",
+          "name": "Cross-Discipline & Workflow",
+          "url": "https://thedesigntools.site/discipline/cross-discipline-workflow/"
+        }
+      ],
       "original_app": {
         "slug": "visual-studio-code",
         "name": "Visual Studio Code"

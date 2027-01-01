@@ -18,8 +18,8 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
 | desigma | Rust | Apache-2.0 | 4/4 | 79/100 | 17 | 1408 | 2026-12-27 | v0.1.0-alpha.30 (2026-12-14) | [deepfounder-ai/desigma](https://github.com/deepfounder-ai/desigma) |
-| FigCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 236 | 6319 | 2026-12-29 | v0.21.0 (2026-12-16) | [storytold/figcraft](https://github.com/storytold/figcraft) |
-| OpenPencil | TypeScript | MIT | 4/4 | 100/100 | 116 | 11732 | 2026-12-29 | v0.19.0 (2026-12-24) | [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) |
+| FigCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 242 | 6374 | 2027-01-01 | v0.21.0 (2026-12-16) | [storytold/figcraft](https://github.com/storytold/figcraft) |
+| OpenPencil | TypeScript | MIT | 4/4 | 100/100 | 131 | 11901 | 2027-01-01 | v0.19.0 (2026-12-24) | [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) |
 | Penpot | Clojure | MPL-2.0 | 0/4 | 100/100 | 399 | 63940 | 2026-12-30 | 2.20.2 (2026-12-29) | [penpot/penpot](https://github.com/penpot/penpot) |
 
 ## Photoshop clones (4)
@@ -27,36 +27,36 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
 | Compositor | Swift | MIT | 4/4 | 97/100 | 28 | 19546 | 2026-12-30 | v2.3.1 (2026-12-30) | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
-| OpenPhoto | Rust | Apache-2.0 | 4/4 | 53/100 | 2 | 27 | 2026-10-13 | v0.2.2 (2026-10-07) | [yuanzhixiang/openphoto](https://github.com/yuanzhixiang/openphoto) |
+| OpenPhoto | Rust | Apache-2.0 | 4/4 | 53/100 | 2 | 28 | 2026-10-13 | v0.2.2 (2026-10-07) | [yuanzhixiang/openphoto](https://github.com/yuanzhixiang/openphoto) |
 | Patchy | C++ | MIT | 4/4 | 90/100 | 9 | 1399 | 2026-12-29 | v1.63 (2026-12-29) | [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) |
-| PhotoCraft | Rust | Apache-2.0 | 4/4 | 100/100 | 800 | 86679 | 2026-12-29 | v0.25.0 (2026-12-28) | [storytold/photocraft](https://github.com/storytold/photocraft) |
+| PhotoCraft | Rust | Apache-2.0 | 4/4 | 100/100 | 803 | 87249 | 2027-01-01 | v0.25.0 (2026-12-28) | [storytold/photocraft](https://github.com/storytold/photocraft) |
 
 ## CapCut clones (2)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| Concat | Rust | AGPL-3.0 | 3/4 | 100/100 | 67 | 30304 | 2026-12-28 | v0.2.15 (2026-12-27) | [jub0t/Concat](https://github.com/jub0t/Concat) |
+| Concat | Rust | AGPL-3.0 | 3/4 | 100/100 | 67 | 31273 | 2026-12-31 | v0.2.15 (2026-12-27) | [jub0t/Concat](https://github.com/jub0t/Concat) |
 | OpenCut | TypeScript | MIT | 0/4 | 69/100 | 101 | 101179 | 2026-09-24 | v0.3.0 (2026-04-15) | [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) |
 
 ## Lightroom clones (2)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| darktable | C | GPL-3.0 | 1/4 | 100/100 | 763 | 13883 | 2026-12-30 | release-5.8.0 (2026-12-21) | [darktable-org/darktable](https://github.com/darktable-org/darktable) |
+| darktable | C | GPL-3.0 | 1/4 | 100/100 | 763 | 13910 | 2027-01-01 | release-5.8.0 (2026-12-21) | [darktable-org/darktable](https://github.com/darktable-org/darktable) |
 | RapidRAW | Rust | AGPL-3.0 | 3/4 | 100/100 | 124 | 11822 | 2026-12-28 | v1.7.5 (2026-12-27) | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) |
 
 ## Microsoft Office clones (2)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| GenOffice | TypeScript | Apache-2.0 | 4/4 | 100/100 | 136 | 16151 | 2026-12-29 | v0.15.893 (2026-12-26) | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) |
+| GenOffice | TypeScript | Apache-2.0 | 4/4 | 100/100 | 145 | 16408 | 2027-01-01 | v0.15.1296 (2026-12-30) | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) |
 | ONLYOFFICE Desktop Editors |  | AGPL-3.0 | 1/4 | 84/100 | 15 | 6102 | 2026-11-13 | v10.0.0 (2026-10-13) | [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) |
 
 ## Notion clones (2)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| AppFlowy | Dart | AGPL-3.0 | 1/4 | 100/100 | 382 | 81087 | 2026-12-23 | 0.16.0 (2026-12-23) | [appflowy-io/appflowy](https://github.com/AppFlowy-IO/AppFlowy) |
+| AppFlowy | Dart | AGPL-3.0 | 1/4 | 100/100 | 382 | 81149 | 2026-12-23 | 0.16.0 (2026-12-23) | [appflowy-io/appflowy](https://github.com/AppFlowy-IO/AppFlowy) |
 | Docmost | TypeScript | AGPL-3.0 | 1/4 | 100/100 | 55 | 22779 | 2026-12-30 | v0.98.2 (2026-12-19) | [docmost/docmost](https://github.com/docmost/docmost) |
 
 ## Abaqus clones (1)
@@ -123,13 +123,13 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| rustyfiles | Rust | MIT | 2/4 | 100/100 | 358 | 25993 | 2026-12-29 | v1.3.5 (2026-12-28) | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) |
+| rustyfiles | Rust | MIT | 2/4 | 100/100 | 405 | 28640 | 2027-01-01 | v1.3.5 (2026-12-28) | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) |
 
 ## Fusion 360 clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| SolidCraft | Rust | Apache-2.0 | 0/4 | 100/100 | 946 | 23485 | 2026-12-29 | v0.76.0 (2026-12-28) | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
+| SolidCraft | Rust | Apache-2.0 | 0/4 | 100/100 | 1003 | 23881 | 2027-01-01 | v0.79.0 (2026-12-31) | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
 
 ## InDesign clones (1)
 
@@ -141,13 +141,13 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| OpenIDEA | TypeScript | Apache-2.0 | 3/4 | 100/100 | 453 | 17837 | 2026-12-29 | v0.1.63 (2026-12-24) | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) |
+| OpenIDEA | TypeScript | Apache-2.0 | 3/4 | 100/100 | 489 | 18391 | 2027-01-01 | v0.1.64 (2026-12-29) | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) |
 
 ## Linktree clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| LinkStack | PHP | AGPL-3.0 | 2/4 | 92/100 | 46 | 4004 | 2026-12-18 | v4.8.8 (2026-10-22) | [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) |
+| LinkStack | PHP | AGPL-3.0 | 2/4 | 92/100 | 46 | 4011 | 2026-12-18 | v4.8.8 (2026-10-22) | [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) |
 
 ## Logi Options+ clones (1)
 
@@ -177,7 +177,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| MuseScore Studio | C++ | GPL-3.0-only | 0/4 | 100/100 | 578 | 15716 | 2026-12-29 | v4.7.8 (2026-12-03) | [musescore/MuseScore](https://github.com/musescore/MuseScore) |
+| MuseScore Studio | C++ | GPL-3.0-only | 0/4 | 100/100 | 579 | 15735 | 2027-01-01 | v4.7.8 (2026-12-03) | [musescore/MuseScore](https://github.com/musescore/MuseScore) |
 
 ## SolidWorks clones (1)
 
